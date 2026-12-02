@@ -16,15 +16,15 @@
         "test:cross-network": "node e2e/cross-network/run.mjs"
     },
     "devDependencies": {
-        "@playwright/test": "^1.64.1",
-        "@sveltejs/vite-plugin-svelte": "^7.3.1",
-        "@tailwindcss/vite": "^4.3.3",
+        "@playwright/test": "^1.65.2",
+        "@sveltejs/vite-plugin-svelte": "^7.3.2",
+        "@tailwindcss/vite": "^4.3.5",
         "@typescript/native-preview": "^7.0.0-dev.20260707.2",
-        "monaco-editor": "^0.57.0",
-        "svelte": "^5.57.2",
-        "svelte-check-native": "^1.9.1",
-        "tailwindcss": "^4.3.3",
-        "vite-plus": "^1.2.0",
+        "monaco-editor": "^0.58.0",
+        "svelte": "^5.60.0",
+        "svelte-check-native": "^1.13.0",
+        "tailwindcss": "^4.3.5",
+        "vite-plus": "^1.8.0",
         "y-indexeddb": "^9.0.12",
         "y-monaco": "^0.1.6",
         "y-multiprovider": "git+https://github.com/woohp/y-multiprovider.git",
@@ -33,7 +33,7 @@
         "yjs": "^13.6.33"
     },
     "overrides": {
-        "vite": "npm:@voidzero-dev/vite-plus-core@^1.2.0"
+        "vite": "npm:@voidzero-dev/vite-plus-core@^8.3.8001"
     },
     "packageManager": "npm@11.12.1"
 }
